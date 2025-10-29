@@ -1,0 +1,22 @@
+<svg width="200" height="50" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FCB300;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Car Icon -->
+  <g transform="translate(5, 15)">
+    <path d="M5 20 L10 10 L20 10 L25 20 Z" fill="url(#logoGradient)"/>
+    <circle cx="10" cy="20" r="3" fill="#232323"/>
+    <circle cx="20" cy="20" r="3" fill="#232323"/>
+    <rect x="8" y="12" width="14" height="6" fill="#232323" opacity="0.3"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="40" y="35" font-family="Roboto, Arial, sans-serif" font-size="24" font-weight="700" fill="#232323">
+    EAccesoriesShop
+  </text>
+</svg>
+
